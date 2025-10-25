@@ -1,0 +1,591 @@
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\appsettings.Development.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\appsettings.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.staticwebassets.runtime.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.exe
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.deps.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.runtimeconfig.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.pdb
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\AutoMapper.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Azure.Core.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Azure.Identity.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Humanizer.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.AspNetCore.Razor.Language.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Build.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Build.Framework.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Elfie.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Features.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Razor.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Scripting.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.VisualBasic.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.VisualBasic.Features.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Workspaces.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.DiaSymReader.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.DotNet.Scaffolding.Shared.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.Core.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.Data.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.KMeansClustering.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.PCA.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.StandardTrainers.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.Transforms.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.CpuMath.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.DataView.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.FastTree.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.NET.StringTools.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\dotnet-aspnet-codegenerator-design.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\Newtonsoft.Json.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.Common.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.Configuration.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.DependencyResolver.Core.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.Frameworks.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.LibraryModel.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.Packaging.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.ProjectModel.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.Protocol.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\NuGet.Versioning.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.CodeDom.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Composition.AttributedModel.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Composition.Convention.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Composition.Hosting.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Composition.Runtime.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Composition.TypedParts.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Drawing.Common.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Memory.Data.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Reflection.MetadataLoadContext.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Runtime.Caching.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Security.Permissions.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\System.Windows.Extensions.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-arm\native\libLdaNative.so
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-arm64\native\libLdaNative.so
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-x64\native\libLdaNative.so
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\osx-arm64\native\libLdaNative.dylib
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\osx-x64\native\libLdaNative.dylib
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x64\native\LdaNative.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x86\native\LdaNative.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-x64\native\libFastTreeNative.so
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\osx-x64\native\libFastTreeNative.dylib
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x64\native\FastTreeNative.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x86\native\FastTreeNative.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.csproj.AssemblyReference.cache
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.GeneratedMSBuildEditorConfig.editorconfig
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.AssemblyInfoInputs.cache
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.AssemblyInfo.cs
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.csproj.CoreCompileInputs.cache
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.MvcApplicationPartsAssemblyInfo.cache
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.RazorAssemblyInfo.cache
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.RazorAssemblyInfo.cs
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets.build.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets.development.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.Advertisements.Web.Microsoft.AspNetCore.StaticWebAssets.props
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.build.Advertisements.Web.props
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.Advertisements.Web.props
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.Advertisements.Web.props
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\staticwebassets.pack.json
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\scopedcss\bundle\Advertisements.Web.styles.css
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\scopedcss\projectbundle\Advertisements.Web.bundle.scp.css
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertis.CBD109B6.Up2Date
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\refint\Advertisements.Web.dll
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.pdb
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.genruntimeconfig.cache
+I:\Mahya\ML.NET course\chapter6\Src 06-14 Predict Project - Part6\Src 06-14 Predict Project - Part6\AdProjectTraining\Advertisements.Web\obj\Debug\net7.0\ref\Advertisements.Web.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\appsettings.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.staticwebassets.runtime.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.exe
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.deps.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.runtimeconfig.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Advertisements.Web.pdb
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\AutoMapper.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Humanizer.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Build.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Build.Framework.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.VisualBasic.Features.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.DiaSymReader.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.Core.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.Data.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.KMeansClustering.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.PCA.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.StandardTrainers.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.Transforms.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.CpuMath.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.DataView.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.ML.FastTree.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.NET.StringTools.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\Newtonsoft.Json.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.Common.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.Configuration.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.DependencyResolver.Core.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.Frameworks.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.LibraryModel.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.Packaging.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.ProjectModel.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.Protocol.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\NuGet.Versioning.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Composition.AttributedModel.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Composition.Convention.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Composition.Hosting.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Composition.Runtime.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Composition.TypedParts.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-arm\native\libLdaNative.so
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-arm64\native\libLdaNative.so
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-x64\native\libLdaNative.so
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\osx-arm64\native\libLdaNative.dylib
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\osx-x64\native\libLdaNative.dylib
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x64\native\LdaNative.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x86\native\LdaNative.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\linux-x64\native\libFastTreeNative.so
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\osx-x64\native\libFastTreeNative.dylib
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x64\native\FastTreeNative.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win-x86\native\FastTreeNative.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.csproj.AssemblyReference.cache
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.AssemblyInfoInputs.cache
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.AssemblyInfo.cs
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.csproj.CoreCompileInputs.cache
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.RazorAssemblyInfo.cache
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.RazorAssemblyInfo.cs
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.sourcelink.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.Advertisements.Web.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.build.Advertisements.Web.props
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.Advertisements.Web.props
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.Advertisements.Web.props
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\scopedcss\bundle\Advertisements.Web.styles.css
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\scopedcss\projectbundle\Advertisements.Web.bundle.scp.css
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertis.CBD109B6.Up2Date
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\refint\Advertisements.Web.dll
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.pdb
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\Advertisements.Web.genruntimeconfig.cache
+C:\Users\KaraPardazesh\source\repos\housing_prediction\Advertisements.Web\obj\Debug\net7.0\ref\Advertisements.Web.dll

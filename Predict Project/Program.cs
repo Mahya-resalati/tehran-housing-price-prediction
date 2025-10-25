@@ -1,0 +1,123 @@
+﻿// See https://aka.ms/new-console-template for more information
+using Microsoft.ML;
+using Microsoft.ML.Data;
+using Microsoft.ML.Trainers.FastTree;
+using System.Data.SqlClient;
+using static System.Formats.Asn1.AsnWriter;
+
+
+var context = new MLContext();
+var allData = FetchAdvertisements();
+// بارگذاری داده‌ها
+var data =context.Data.LoadFromEnumerable(allData);
+
+//پیش پردازش داده‌ها:
+
+var preprocessingPipeline= context.Transforms.Categorical
+    .OneHotEncoding("LocationNameEncoded", "LocationName")
+    .Append(context.Transforms.NormalizeMinMax("AreaNormalized", "Area"))
+    .Append(context.Transforms.NormalizeMinMax("BuildYearNormalized", "BuildYear"))
+    .Append(context.Transforms.NormalizeMinMax("RoomsNormalized", "Rooms"))
+    .Append(context.Transforms.NormalizeMinMax("FloorNormalized", "Floor"))
+    .Append(context.Transforms.Conversion
+    .ConvertType("ElevatorConverted", "Elevator",outputKind: Microsoft.ML.Data.DataKind.Single))
+     .Append(context.Transforms.Conversion
+    .ConvertType("ParkingConverted", "Parking", outputKind: Microsoft.ML.Data.DataKind.Single))
+     .Append(context.Transforms.Conversion
+    .ConvertType("StorageConverted", "Storage", outputKind: Microsoft.ML.Data.DataKind.Single))
+    .Append(context.Transforms.Concatenate("Features", "AreaNormalized" , "BuildYearNormalized"
+    , "RoomsNormalized", "FloorNormalized", "ElevatorConverted",
+    "ParkingConverted", "StorageConverted", "LocationNameEncoded"));
+
+//آموزش مدل:
+var trainingPipeline = preprocessingPipeline
+    .Append(context.Transforms.CopyColumns("Label", "TotalPrice"))
+    .Append(context.Regression.Trainers.FastTree(new FastTreeRegressionTrainer.Options
+    {
+        NumberOfLeaves = 20,
+        NumberOfTrees = 100,
+        LearningRate = 0.1
+    }))
+    .Append(context.Transforms.CopyColumns("Score", "Score"));
+
+var tts=context.Data.TrainTestSplit(data,testFraction:0.2);
+
+var trainedModel = trainingPipeline.Fit(tts.TrainSet);
+
+// Save model
+context.Model.Save(trainedModel, data.Schema, "model.zip");
+
+
+var predEngine = context.Model.CreatePredictionEngine<Advertisement, HousePricePrediction>(trainedModel);
+
+var result= predEngine.Predict(new Advertisement
+{
+    Area = 160,
+    BuildYear = 139*4,
+    Rooms = 3,
+    Floor = 1,
+    Elevator = true,
+    Parking = true,
+    Storage = true,
+    LocationName = "جردن"
+});
+
+Console.WriteLine($"Predicted price:{result.Price.ToString("n0")}");
+
+
+//ارزیابی مدل:
+var predictions = trainedModel.Transform(tts.TestSet);
+var metrics =context.Regression.Evaluate(predictions);
+Console.WriteLine($"R^2: {metrics.RSquared:0.##}");
+Console.WriteLine($"Mean Absolute Error(MAE) :{metrics.MeanAbsoluteError.ToString("n0")} Toman");
+Console.WriteLine($"Mean Squared Error(MSE) : {metrics.MeanSquaredError.ToString("n0")} Toman ");
+Console.WriteLine($"Root Mean Squared Error(RMSE): {metrics.RootMeanSquaredError.ToString("n0")} Toman");
+
+static List<Advertisement> FetchAdvertisements()
+{
+    var advertisements = new List<Advertisement>();
+    string connectionString = "Server=.;Database=AdvertisementsDB;Integrated Security=True;";
+
+    using (SqlConnection connection = new SqlConnection(connectionString))
+    {
+        connection.Open();
+
+        string query = @"SELECT a.Area, a.BuildYear, a.Rooms, a.TotalPrice, a.Floor, a.Elevator, a.Parking, a.Storage, l.Name
+                         FROM Advertisements a
+                         INNER JOIN Locations l ON a.LocationId = l.Id";
+
+        using (SqlCommand command = new SqlCommand(query, connection))
+        using (SqlDataReader reader = command.ExecuteReader())
+        {
+            while (reader.Read())
+            {
+                var ad = new Advertisement
+                {
+                    Area = (int)reader.GetInt32(0),
+                    BuildYear = (int)reader.GetInt32(1),
+                    Rooms = (int)reader.GetInt32(2),
+                    TotalPrice = (long)reader.GetInt64(3),
+                    Floor = (int)reader.GetInt32(4),
+                    Elevator = reader.GetBoolean(5),
+                    Parking = reader.GetBoolean(6),
+                    Storage = reader.GetBoolean(7),
+                    LocationName = reader.GetString(8)
+                };
+
+                advertisements.Add(ad);
+            }
+        }
+
+        connection.Close();
+    }
+
+    return advertisements;
+}
+
+
+public class HousePricePrediction
+{
+    [ColumnName("Score")]
+    public float Price { get; set; }
+
+}

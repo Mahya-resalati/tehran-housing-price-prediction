@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Advertisements.Web.props" />
+</Project>
